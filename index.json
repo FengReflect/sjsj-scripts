@@ -16,20 +16,6 @@
       "downloads": 0,
       "file": "scripts/hello_market/main.py",
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
-    },
-    {
-      "id": "repro_probe",
-      "name": "煮酒答题",
-      "author": "风兮",
-      "version": "1.0.0",
-      "desc": "复现未知接口用",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/repro_probe/main.py",
-      "sha256": "5a8f843e6a1cd28927e912fd492f3702a6922f1a774a82e127af49d2e52ee5e7",
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
