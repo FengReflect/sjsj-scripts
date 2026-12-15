@@ -30,6 +30,20 @@
       "sha256": "5a8f843e6a1cd28927e912fd492f3702a6922f1a774a82e127af49d2e52ee5e7",
       "featured": false,
       "downloads": 0
+    },
+    {
+      "id": "pc_dispatch_probe",
+      "name": "拍卖会",
+      "author": "风兮",
+      "version": "1.3.0",
+      "desc": "验证分发",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/pc_dispatch_probe/main.py",
+      "sha256": "be6d1a155715652a52302048831324d584206d317d22bd3710b5fd71ad0d3631",
+      "featured": false,
+      "downloads": 0
     }
   ]
 }
