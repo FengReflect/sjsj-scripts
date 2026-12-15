@@ -16,21 +16,6 @@
       "downloads": 0,
       "file": "scripts/hello_market/main.py",
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
-    },
-    {
-      "id": "e2e_publish_probe",
-      "name": "发布链路自检",
-      "author": "风兮",
-      "version": "0.0.1",
-      "desc": "仅用于验证一键发布/下架链路，测试后立即下架。",
-      "tags": [
-        "测试",
-        "自检"
-      ],
-      "file": "scripts/e2e_publish_probe/main.py",
-      "sha256": "fc3dc30731ca75528d028935db22f5b98bcd072ef54cbfcdacd2d04b4a0acfc2",
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
