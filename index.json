@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "updated": "2026-12-15",
+  "scripts": [
+    {
+      "id": "hello_market",
+      "name": "市场示例脚本",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "只打印角色名与等级的示例脚本，用于验证「发布 → 索引 → 下载 → 安装」链路是否打通。",
+      "tags": [
+        "示例",
+        "调试"
+      ],
+      "featured": true,
+      "downloads": 0,
+      "file": "scripts/hello_market/main.py",
+      "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
+    }
+  ]
+}
