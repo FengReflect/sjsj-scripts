@@ -18,20 +18,6 @@
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
     },
     {
-      "id": "takedown_probe_259",
-      "name": "下架测试探针",
-      "author": "风兮",
-      "version": "0.0.1",
-      "desc": "仅用于验证下架链路，测完立即删除。",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/takedown_probe_259/main.py",
-      "sha256": "a9ffe74ecd180df36a161bce6b9ca6b6bf71bfa35c684ef6bbedb303b4608807",
-      "featured": false,
-      "downloads": 0
-    },
-    {
       "id": "builtin_plugin_bag",
       "name": "背包",
       "author": "神猪大王",
