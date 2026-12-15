@@ -16,20 +16,6 @@
       "downloads": 0,
       "file": "scripts/hello_market/main.py",
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
-    },
-    {
-      "id": "android12_probe2",
-      "name": "背包",
-      "author": "神猪大王",
-      "version": "2.2.1",
-      "desc": "弹窗版背包：物品按道具/材料/装备/五行八卦/法宝分类，关键词筛选；物品确认后使用，武魂选择槽位上阵；背包扩展查看剩余天数并按能量续费（7/14 天，仅剩余 6 天以下可续费，与游戏内规则一致）",
-      "tags": [
-        "其他"
-      ],
-      "file": "scripts/android12_probe2/main.py",
-      "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
