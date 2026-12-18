@@ -30,6 +30,22 @@
       "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
       "featured": false,
       "downloads": 0
+    },
+    {
+      "id": "kamicetest",
+      "name": "卡密自测",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "卡密链路自测",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/kamicetest/main.py",
+      "sha256": "7bb348439687610beada8c10725f2cd2e3eb2009a1a72fe2d538b52db2201e1b",
+      "paid": true,
+      "price": "1元",
+      "featured": false,
+      "downloads": 0
     }
   ]
 }
