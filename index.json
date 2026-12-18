@@ -30,6 +30,22 @@
       "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
       "featured": false,
       "downloads": 0
+    },
+    {
+      "id": "licpaytest",
+      "name": "付费自测",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "卡密全链路自测",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/licpaytest/main.py",
+      "sha256": "fd1ebd16fa47c5c54ef75dc934e4692029d60c83b5b71ad2bee507a2979b4697",
+      "paid": true,
+      "price": "10元/月",
+      "featured": false,
+      "downloads": 0
     }
   ]
 }
