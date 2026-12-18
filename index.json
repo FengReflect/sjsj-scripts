@@ -16,6 +16,30 @@
       "downloads": 0,
       "file": "scripts/hello_market/main.py",
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
+    },
+    {
+      "id": "builtin_plugin_auction",
+      "name": "拍卖会",
+      "author": "111",
+      "version": "1.3.0",
+      "desc": "111",
+      "tags": [
+        "111"
+      ],
+      "file": "scripts/builtin_plugin_auction/main.py",
+      "sha256": "e54ff8245099cac3f1aa0f550daae8001e5ade2bdecc8b63897b119688996c1b",
+      "paid": true,
+      "price": "1",
+      "audit": "ok",
+      "amountFen": 100,
+      "days": 30,
+      "pay": {
+        "name": "111",
+        "file": "market/pay/builtin_plugin_auction.png"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797602777541
     }
   ]
 }
