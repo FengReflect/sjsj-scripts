@@ -46,30 +46,6 @@
       "price": "1",
       "featured": false,
       "downloads": 0
-    },
-    {
-      "id": "v2pay_test",
-      "name": "支付链路测试",
-      "author": "风兮支付测试",
-      "version": "1.0.0",
-      "desc": "自动收款自检",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/v2pay_test/main.py",
-      "sha256": "f2963afe0aaf813cdc82d1b10f014521f7966665881d80a249da58b860493968",
-      "paid": true,
-      "price": "9.90 元",
-      "audit": "ok",
-      "amountFen": 990,
-      "days": 30,
-      "pay": {
-        "name": "风兮测试",
-        "file": "market/pay/v2pay_test.png"
-      },
-      "featured": false,
-      "downloads": 0,
-      "ts": 1797598930017
     }
   ]
 }
