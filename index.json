@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "scripts": [
     {
       "id": "hello_market",
@@ -28,20 +28,6 @@
       ],
       "file": "scripts/builtin_plugin_bag/main.py",
       "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
-      "featured": false,
-      "downloads": 0
-    },
-    {
-      "id": "builtin_plugin_yuanxiao",
-      "name": "天狗接月光",
-      "author": "风兮",
-      "version": "1.2.0",
-      "desc": "测试",
-      "tags": [
-        "测试1"
-      ],
-      "file": "scripts/builtin_plugin_yuanxiao/main.py",
-      "sha256": "f6ff85d284250e2256e0b87980820e96c499967849270e60df3bf9c77b3a249a",
       "featured": false,
       "downloads": 0
     }
