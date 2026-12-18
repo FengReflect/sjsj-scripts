@@ -40,6 +40,30 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797601617309
+    },
+    {
+      "id": "v2qr_test2",
+      "name": "收款码测试2",
+      "author": "风兮收款码测试",
+      "version": "1.0.0",
+      "desc": "复用同一张码",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/v2qr_test2/main.py",
+      "sha256": "123b0f44c264348041f22044f7380ffb178ef55c73778f29ba18ae1920aeb281",
+      "paid": true,
+      "price": "19.90 元",
+      "audit": "ok",
+      "amountFen": 1990,
+      "days": 30,
+      "pay": {
+        "name": "风兮收款码测试",
+        "file": "market/pay/v2qr_test2.png"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797601642915
     }
   ]
 }
