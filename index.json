@@ -46,27 +46,6 @@
       "price": "1",
       "featured": false,
       "downloads": 0
-    },
-    {
-      "id": "paid_client_test",
-      "name": "客户端付费自测",
-      "author": "风兮",
-      "version": "1.0.0",
-      "desc": "客户端链路自测",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/paid_client_test/main.py",
-      "sha256": "9810668ef2db46e129c820838a7d1d39baff27fc74d60f05e2ae395d77059f30",
-      "paid": true,
-      "price": "1元/7天",
-      "audit": "ok",
-      "pay": {
-        "name": "风兮测试",
-        "file": "market/pay/paid_client_test.png"
-      },
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
