@@ -64,6 +64,28 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797597784536
+    },
+    {
+      "id": "v2_paid_test",
+      "name": "付费测试脚本",
+      "author": "风兮测试开发者",
+      "version": "1.0.0",
+      "desc": "付费自检",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/v2_paid_test/main.py",
+      "sha256": "c135d251092ad6f8065d63fad926a3803cd12efa59a98f72938bafd7a288baf4",
+      "paid": true,
+      "price": "9.9元/月",
+      "audit": "ok",
+      "pay": {
+        "name": "风兮测试",
+        "file": "market/pay/v2_paid_test.png"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797597794009
     }
   ]
 }
