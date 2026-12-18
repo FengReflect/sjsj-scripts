@@ -46,24 +46,6 @@
       "price": "1",
       "featured": false,
       "downloads": 0
-    },
-    {
-      "id": "v2c_free_test",
-      "name": "客户端V2测试",
-      "author": "风兮客户端测试",
-      "version": "1.0.0",
-      "desc": "自检",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/v2c_free_test/main.py",
-      "sha256": "14487a49594ead6d78869814c79fd94aead792a1f8e5a5905f41302b7dbcdab1",
-      "paid": false,
-      "price": "",
-      "audit": "ok",
-      "featured": false,
-      "downloads": 0,
-      "ts": 1797598040910
     }
   ]
 }
