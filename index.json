@@ -30,20 +30,6 @@
       "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
       "featured": false,
       "downloads": 0
-    },
-    {
-      "id": "tmp_takedown_test",
-      "name": "下架回归测试脚本",
-      "author": "风兮",
-      "version": "0.0.1",
-      "desc": "下架回归测试",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/tmp_takedown_test/main.py",
-      "sha256": "67c69194d36dfc7c0667cb4a49fea946c0571556a0ff628bb0d8723b3e9cf5b3",
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
