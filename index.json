@@ -30,22 +30,6 @@
       "sha256": "c4ca0c01077aafabf943acd77984555a0512a6a60d9c01e9fb2e0cb9b980672e",
       "featured": false,
       "downloads": 0
-    },
-    {
-      "id": "builtin_plugin_catch_soul",
-      "name": "抓器灵",
-      "author": "内置",
-      "version": "2.3.1",
-      "desc": "测试",
-      "tags": [
-        "测试"
-      ],
-      "file": "scripts/builtin_plugin_catch_soul/main.py",
-      "sha256": "b231b22da983a9a85e0b3bd8e9975ddd3c4bdad6a841a3f7437fa66f7d7a0488",
-      "paid": true,
-      "price": "1",
-      "featured": false,
-      "downloads": 0
     }
   ]
 }
