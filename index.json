@@ -35,13 +35,13 @@
       "id": "kamicetest",
       "name": "卡密自测",
       "author": "风兮",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "desc": "卡密链路自测",
       "tags": [
         "测试"
       ],
       "file": "scripts/kamicetest/main.py",
-      "sha256": "7bb348439687610beada8c10725f2cd2e3eb2009a1a72fe2d538b52db2201e1b",
+      "sha256": "6e5759d00fbfe4eceecea382fb47844069b13937759d3a0a2456a69686a3323c",
       "paid": true,
       "price": "1元",
       "featured": false,
