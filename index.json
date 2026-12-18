@@ -46,6 +46,27 @@
       "price": "1",
       "featured": false,
       "downloads": 0
+    },
+    {
+      "id": "paid_test",
+      "name": "付费测试脚本",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "只用于链路自测",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/paid_test/main.py",
+      "sha256": "7e1a84f7cdc21d3547a9e239606382e5e2ab51c06b0792490fa56db353cb7663",
+      "paid": true,
+      "price": "1元/7天",
+      "audit": "ok",
+      "pay": {
+        "name": "风兮测试",
+        "file": "market/pay/paid_test.png"
+      },
+      "featured": false,
+      "downloads": 0
     }
   ]
 }
