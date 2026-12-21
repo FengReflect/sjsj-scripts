@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "scripts": [
     {
       "id": "hello_market",
@@ -42,6 +42,38 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797690799364
+    },
+    {
+      "id": "demo",
+      "name": "莲台无双关羽打法demo",
+      "author": "未知",
+      "version": "1.0.0",
+      "desc": "本脚本是免费的，可以不用扫码付费，付费仅用于打赏，赞赏开发者，审批我都会给过的",
+      "tags": [
+        "莲台",
+        "免费",
+        "赞赏",
+        "测试"
+      ],
+      "file": "scripts/demo/main.py",
+      "sha256": "3a89231bc67979844b546f6a24ba0078db267009edf81a887636d99de424d3e2",
+      "paid": true,
+      "price": "1.00 元",
+      "encMode": "assistant",
+      "entry": "run",
+      "api": 1,
+      "audit": "ok",
+      "amountFen": 100,
+      "days": 0,
+      "pay": {
+        "name": "未知",
+        "qq": "3122939417",
+        "wechat": "",
+        "file": "market/pay/demo.png"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797851801256
     }
   ]
 }
