@@ -16,40 +16,6 @@
       "downloads": 0,
       "file": "scripts/hello_market/main.py",
       "sha256": "23ee8e7181b29ded703c3c7deeb0f089f27c44d962e471d23d087407c95e271a"
-    },
-    {
-      "id": "py_6af1b2",
-      "name": "莲台无双关羽打法.py",
-      "author": "风兮",
-      "version": "1.0.0",
-      "desc": "此脚本我勾选了人工审核，可以不用付费点击我已付款，一般我看到都会给你过审批，不是强制付费。\n  仅用于打赏，打赏以及对应的额度都会在服务器记录，赠送VIP称号，享受内测玩家部分权利",
-      "tags": [
-        "莲台",
-        "打赏",
-        "免费"
-      ],
-      "file": "scripts/py_6af1b2/main.py",
-      "sha256": "012d08bdc085d23cac2a9719c8d2979a3d6d6b4166b755785808cf5e250d9b61",
-      "paid": true,
-      "price": "999999.00 元",
-      "encMode": "assistant",
-      "entry": "run",
-      "api": 1,
-      "audit": "ok",
-      "amountFen": 99999900,
-      "days": 0,
-      "pay": {
-        "name": "风兮",
-        "qq": "3122939417",
-        "wechat": "",
-        "mode": "qrcode",
-        "channel": "wechat",
-        "approveMode": "auto",
-        "file": "market/pay/py_6af1b2.png"
-      },
-      "featured": false,
-      "downloads": 0,
-      "ts": 1797908703037
     }
   ]
 }
