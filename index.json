@@ -1,5 +1,40 @@
 {
   "schema": 1,
   "updated": "2026-12-22",
-  "scripts": []
+  "scripts": [
+    {
+      "id": "py_6af1b2",
+      "name": "莲台无双关羽打法.py",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "可免费，可打赏，人工审批不打赏看到了也会过的",
+      "tags": [
+        "莲台",
+        "免费",
+        "赞助"
+      ],
+      "file": "scripts/py_6af1b2/main.py",
+      "sha256": "bf92c59372f55eeddf11ad14ae4e422746f53e1b1b1881b46bb5dbe192cff1e6",
+      "paid": true,
+      "price": "1.00 元",
+      "encMode": "assistant",
+      "entry": "run",
+      "api": 1,
+      "audit": "ok",
+      "amountFen": 100,
+      "days": 0,
+      "pay": {
+        "name": "风兮",
+        "qq": "3122939417",
+        "wechat": "",
+        "mode": "qrcode",
+        "channel": "wechat",
+        "approveMode": "manual",
+        "file": "market/pay/py_6af1b2.png"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797910943495
+    }
+  ]
 }
