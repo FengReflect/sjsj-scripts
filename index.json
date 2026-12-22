@@ -50,6 +50,38 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797908703037
+    },
+    {
+      "id": "py_ce23f1",
+      "name": "背包.py",
+      "author": "b小研究",
+      "version": "2.1.0",
+      "desc": "测试",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/py_ce23f1/main.py",
+      "sha256": "3b95581c492ccb33b2caa032e95a41677ba76a5d7d2e6fee2b392858db5d3400",
+      "paid": true,
+      "price": "以支付宝为准",
+      "encMode": "assistant",
+      "entry": "run",
+      "api": 1,
+      "audit": "ok",
+      "amountFen": 0,
+      "days": 0,
+      "pay": {
+        "name": "b小研究",
+        "qq": "3122939417",
+        "wechat": "",
+        "mode": "nowpay",
+        "channel": "alipay",
+        "approveMode": "auto",
+        "productId": "DIRECT_84398f295b7a3864b4771b7e11f5f6ce"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1797910578209
     }
   ]
 }
