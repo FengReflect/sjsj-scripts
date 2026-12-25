@@ -35,6 +35,38 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797910943495
+    },
+    {
+      "id": "script_06d31d_2",
+      "name": "祝福",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "测试",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/script_06d31d_2/main.py",
+      "sha256": "a400ff1e3fcf68a9b85681fe4b78ebe386de2bcc202a1b428b80da90538eb34e",
+      "paid": true,
+      "price": "以支付宝为准",
+      "encMode": "self",
+      "entry": "run",
+      "api": 1,
+      "audit": "ok",
+      "amountFen": 0,
+      "days": 0,
+      "pay": {
+        "name": "风兮",
+        "qq": "312293941",
+        "wechat": "",
+        "mode": "nowpay",
+        "channel": "alipay",
+        "approveMode": "auto",
+        "productId": "DIRECT_84398f295b7a3864b4771b7e11f5f6ce"
+      },
+      "featured": false,
+      "downloads": 0,
+      "ts": 1798201770056
     }
   ]
 }
