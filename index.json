@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "scripts": [
     {
       "id": "py_6af1b2",
@@ -35,6 +35,27 @@
       "featured": false,
       "downloads": 0,
       "ts": 1797910943495
+    },
+    {
+      "id": "script_06d31d_2",
+      "name": "祝福",
+      "author": "风兮",
+      "version": "1.0.0",
+      "desc": "测试",
+      "tags": [
+        "测试"
+      ],
+      "file": "scripts/script_06d31d_2/main.py",
+      "sha256": "a400ff1e3fcf68a9b85681fe4b78ebe386de2bcc202a1b428b80da90538eb34e",
+      "paid": false,
+      "price": "",
+      "encMode": "assistant",
+      "entry": "run",
+      "api": 1,
+      "audit": "ok",
+      "featured": false,
+      "downloads": 0,
+      "ts": 1798199308840
     }
   ]
 }
